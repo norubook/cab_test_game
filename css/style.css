@@ -1,0 +1,13 @@
+.option {
+    background-color: #f9f9f9;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    color: #333;
+    cursor: pointer;
+    display: block;
+    font-size: 1rem;
+    padding: 1rem;
+    width: 100%;
+    text-align: left;
+    transition: background-color 0.3s, border-color 0.3s;
+}
